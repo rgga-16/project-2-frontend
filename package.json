@@ -18,7 +18,7 @@
     "@svelte-put/copy": "^3.0.2",
     "autoprefixer": "^10.4.16",
     "gh-pages": "^6.1.1",
-    "postcss": "^8.4.32",
+    "postcss": "^8.5.10",
     "postcss-load-config": "^5.0.2",
     "rollup": "^3.15.0",
     "rollup-plugin-css-only": "^4.3.0",
